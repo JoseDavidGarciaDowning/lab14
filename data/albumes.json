@@ -1,0 +1,98 @@
+[
+  {
+    "titulo": "Thriller",
+    "artista": "Michael Jackson",
+    "genero": "Pop",
+    "anio": 1982,
+    "sello": "Epic",
+    "pistas": 9,
+    "imagen": "thriller.avif",
+    "slug": "thriller",
+    "resumen": "El album mas vendido de la historia.",
+    "descripcion": "Album de Michael Jackson que redefinio la musica pop de los anos 80."
+  },
+  {
+    "titulo": "The Dark Side of the Moon",
+    "artista": "Pink Floyd",
+    "genero": "Rock",
+    "anio": 1973,
+    "sello": "Harvest",
+    "pistas": 10,
+    "imagen": "dark-side.avif",
+    "slug": "the-dark-side-of-the-moon",
+    "resumen": "Obra maestra del rock progresivo.",
+    "descripcion": "Album conceptual que explora temas como el tiempo, la codicia y la muerte."
+  },
+  {
+    "titulo": "Back in Black",
+    "artista": "AC/DC",
+    "genero": "Rock",
+    "anio": 1980,
+    "sello": "Atlantic",
+    "pistas": 10,
+    "imagen": "back-in-black.avif",
+    "slug": "back-in-black",
+    "resumen": "Uno de los albumes de rock mas vendidos.",
+    "descripcion": "Album tributo a Bon Scott, con Brian Johnson como nuevo vocalista."
+  },
+  {
+    "titulo": "Rumours",
+    "artista": "Fleetwood Mac",
+    "genero": "Pop Rock",
+    "anio": 1977,
+    "sello": "Warner Bros",
+    "pistas": 11,
+    "imagen": "rumours.avif",
+    "slug": "rumours",
+    "resumen": "Album iconico de los 70s.",
+    "descripcion": "Grabado en medio de crisis relaciones internas, se convirtio en un clasico atemporal."
+  },
+  {
+    "titulo": "Nevermind",
+    "artista": "Nirvana",
+    "genero": "Grunge",
+    "anio": 1991,
+    "sello": "DGC",
+    "pistas": 12,
+    "imagen": "nevermind.avif",
+    "slug": "nevermind",
+    "resumen": "El album que llevo el grunge al mainstream.",
+    "descripcion": "Segundo album de Nirvana que cambio la industria musical con Smells Like Teen Spirit."
+  },
+  {
+    "titulo": "Kind of Blue",
+    "artista": "Miles Davis",
+    "genero": "Jazz",
+    "anio": 1959,
+    "sello": "Columbia",
+    "pistas": 5,
+    "imagen": "kind-of-blue.avif",
+    "slug": "kind-of-blue",
+    "resumen": "El album de jazz mas influyente.",
+    "descripcion": "Grabacion modal que revoluciono el jazz y sigue siendo referente para musicos de todo el mundo."
+  },
+  {
+    "titulo": "Abbey Road",
+    "artista": "The Beatles",
+    "genero": "Rock",
+    "anio": 1969,
+    "sello": "Apple",
+    "pistas": 17,
+    "imagen": "abbey-road.avif",
+    "slug": "abbey-road",
+    "resumen": "El ultimo album grabado por The Beatles.",
+    "descripcion": "Incluye el famoso medley del lado B y la iconica portada en el cruce de Abbey Road."
+  },
+  {
+    "titulo": "La Bamba",
+    "artista": "Ritchie Valens",
+    "genero": "Rock and Roll",
+    "anio": 1958,
+    "sello": "Del-Fi",
+    "pistas": 12,
+    "imagen": "la-bamba.avif",
+    "slug": "la-bamba",
+    "resumen": "Pionero del rock en espanol.",
+    "descripcion": "Album que incluye la celebre cancion La Bamba, basada en un son jarocho veracruzano."
+  }
+]
