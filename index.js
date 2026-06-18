@@ -1,5 +1,6 @@
 import express from "express";
 import dotenv from "dotenv";
+import { fileURLToPath } from "node:url";
 import { getAll } from "./routes/albumes/getAll.js";
 import { getBySlug } from "./routes/albumes/getBySlug.js";
 import { getByGenero } from "./routes/albumes/getByGenero.js";
@@ -46,6 +47,11 @@ app.use((req, res) => {
   res.status(404).json({ error: "Ruta no encontrada" });
 });
 
-app.listen(PORT, () => {
-  console.log(`DiscoStore API corriendo en http://${HOST}:${PORT}`);
-});
+export { app };
+
+const isMain = process.argv[1] === fileURLToPath(import.meta.url);
+if (isMain) {
+  app.listen(PORT, () => {
+    console.log(`DiscoStore API corriendo en http://${HOST}:${PORT}`);
+  });
+}
